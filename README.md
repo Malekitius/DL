@@ -1,14 +1,56 @@
-# Deep Learning Study Plan
+# Deep Learning Notes
 
-This repository is a personal knowledge base for deep learning notes and practical assignments. Notes are written in English. The main goal is to build strong mathematical intuition and implementation skills for modern deep learning architectures.
+A structured learning repository for deep learning theory, architectures, and implementation practice.
+
+The notes are written in English. The purpose of this repository is to build a precise mathematical understanding of deep learning and reinforce it with practical assignments.
+
+## Overview
+
+| Area | Scope |
+| --- | --- |
+| Main focus | Deep learning theory, computer vision, sequence models, Transformers, generative models |
+| Format | Markdown notes and practical assignments |
+| Language | English |
+| Planned duration | 18 weeks |
+| Planned notes | 67 |
+| Planned practice assignments | 9 |
+
+## Navigation
+
+- [Track 1: Deep Learning Theory](#track-1-deep-learning-theory)
+- [Track 2: Computer Vision](#track-2-computer-vision)
+- [Track 3: Sequences](#track-3-sequences)
+- [Track 4: Transformers](#track-4-transformers)
+- [Track 5: Generative Models](#track-5-generative-models)
+- [Progress Tracker](#progress-tracker)
+
+## Repository Structure
+
+```text
+.
+|-- README.md
+|-- notes/
+|   |-- track-1-theory/
+|   |-- track-2-computer-vision/
+|   |-- track-3-sequences/
+|   |-- track-4-transformers/
+|   `-- track-5-generative-models/
+`-- practice/
+    |-- track-1-theory/
+    |-- track-2-computer-vision/
+    |-- track-4-transformers/
+    `-- track-5-generative-models/
+```
 
 ## Track 1: Deep Learning Theory
 
-**Goal:** be able to explain any neural network architecture from a mathematical point of view.
+**Goal:** explain neural network architectures from a mathematical point of view.
 
 ### Module 1: Neural Network Foundations
 
-**Duration:** 2 weeks
+| Duration | Status |
+| --- | --- |
+| 2 weeks | Not started |
 
 **Notes**
 
@@ -27,9 +69,9 @@ This repository is a personal knowledge base for deep learning notes and practic
 
 ### Module 2: Backpropagation and Computational Graphs
 
-**Duration:** 2 weeks
-
-This module has already been started.
+| Duration | Status |
+| --- | --- |
+| 2 weeks | In progress |
 
 **Notes**
 
@@ -46,7 +88,9 @@ This module has already been started.
 
 ### Module 3: Regularization and Training
 
-**Duration:** 1 week
+| Duration | Status |
+| --- | --- |
+| 1 week | Not started |
 
 **Notes**
 
@@ -64,7 +108,9 @@ This module has already been started.
 
 ### Module 4: CNN
 
-**Duration:** 2 weeks
+| Duration | Status |
+| --- | --- |
+| 2 weeks | Not started |
 
 **Notes**
 
@@ -80,7 +126,9 @@ This module has already been started.
 
 ### Module 5: Modern CNN Architectures
 
-**Duration:** 1 week
+| Duration | Status |
+| --- | --- |
+| 1 week | Not started |
 
 **Notes**
 
@@ -89,9 +137,6 @@ This module has already been started.
 - [ ] [VGG](notes/track-2-computer-vision/module-5-modern-cnns/vgg.md)
 - [ ] [ResNet](notes/track-2-computer-vision/module-5-modern-cnns/resnet.md)
 - [ ] [DenseNet](notes/track-2-computer-vision/module-5-modern-cnns/densenet.md)
-
-**Most important concept**
-
 - [ ] [Residual Connections](notes/track-2-computer-vision/module-5-modern-cnns/residual-connections.md)
 
 ## Track 3: Sequences
@@ -100,7 +145,9 @@ This module has already been started.
 
 ### Module 6: RNN
 
-**Duration:** 1 week
+| Duration | Status |
+| --- | --- |
+| 1 week | Not started |
 
 **Notes**
 
@@ -111,7 +158,9 @@ This module has already been started.
 
 ### Module 7: LSTM and GRU
 
-**Duration:** 1 week
+| Duration | Status |
+| --- | --- |
+| 1 week | Not started |
 
 **Notes**
 
@@ -123,11 +172,13 @@ This module has already been started.
 
 ## Track 4: Transformers
 
-This is the most important section.
+**Goal:** understand Attention and the full Transformer architecture deeply enough to implement and explain it.
 
 ### Module 8: Attention
 
-**Duration:** 2 weeks
+| Duration | Status |
+| --- | --- |
+| 2 weeks | Not started |
 
 **Notes**
 
@@ -139,7 +190,9 @@ This is the most important section.
 
 ### Module 9: Transformer
 
-**Duration:** 2 weeks
+| Duration | Status |
+| --- | --- |
+| 2 weeks | Not started |
 
 **Notes**
 
@@ -155,10 +208,80 @@ This is the most important section.
 - [ ] [Implement a Transformer in PyTorch](practice/track-4-transformers/module-9-transformer/transformer-pytorch.md)
 - [ ] [Read "Attention Is All You Need"](practice/track-4-transformers/module-9-transformer/attention-is-all-you-need.md)
 
-## Progress
+## Track 5: Generative Models
 
-- Total duration: 14 weeks
-- Tracks: 4
-- Modules: 9
-- Notes planned: 52
-- Practice assignments planned: 6
+**Goal:** understand how neural networks learn latent representations and generate new data.
+
+### Module 10: Autoencoders
+
+| Duration | Status |
+| --- | --- |
+| 1 week | Not started |
+
+**Notes**
+
+- [ ] [Autoencoder](notes/track-5-generative-models/module-10-autoencoders/autoencoder.md)
+- [ ] [Encoder, Decoder, and Bottleneck](notes/track-5-generative-models/module-10-autoencoders/encoder-decoder-bottleneck.md)
+- [ ] [Reconstruction Loss](notes/track-5-generative-models/module-10-autoencoders/reconstruction-loss.md)
+- [ ] [Denoising Autoencoder](notes/track-5-generative-models/module-10-autoencoders/denoising-autoencoder.md)
+
+**Practice**
+
+- [ ] [Train an Autoencoder on MNIST](practice/track-5-generative-models/module-10-autoencoders/autoencoder-mnist.md)
+
+### Module 11: Variational Autoencoders
+
+| Duration | Status |
+| --- | --- |
+| 1 week | Not started |
+
+**Notes**
+
+- [ ] [Latent Variable Models](notes/track-5-generative-models/module-11-vae/latent-variable-models.md)
+- [ ] [Evidence Lower Bound](notes/track-5-generative-models/module-11-vae/elbo.md)
+- [ ] [KL Divergence](notes/track-5-generative-models/module-11-vae/kl-divergence.md)
+- [ ] [Reparameterization Trick](notes/track-5-generative-models/module-11-vae/reparameterization-trick.md)
+- [ ] [Variational Autoencoder Architecture](notes/track-5-generative-models/module-11-vae/vae-architecture.md)
+
+**Practice**
+
+- [ ] [Implement a Variational Autoencoder](practice/track-5-generative-models/module-11-vae/vae-pytorch.md)
+
+### Module 12: Diffusion Models
+
+| Duration | Status |
+| --- | --- |
+| 2 weeks | Not started |
+
+**Notes**
+
+- [ ] [Diffusion Models Overview](notes/track-5-generative-models/module-12-diffusion/diffusion-models-overview.md)
+- [ ] [Forward Diffusion Process](notes/track-5-generative-models/module-12-diffusion/forward-diffusion-process.md)
+- [ ] [Reverse Denoising Process](notes/track-5-generative-models/module-12-diffusion/reverse-denoising-process.md)
+- [ ] [Noise Schedules](notes/track-5-generative-models/module-12-diffusion/noise-schedules.md)
+- [ ] [Denoising Diffusion Probabilistic Models](notes/track-5-generative-models/module-12-diffusion/ddpm.md)
+- [ ] [Score Matching](notes/track-5-generative-models/module-12-diffusion/score-matching.md)
+- [ ] [U-Net for Diffusion Models](notes/track-5-generative-models/module-12-diffusion/unet-for-diffusion.md)
+
+**Practice**
+
+- [ ] [Implement a Simple DDPM on MNIST](practice/track-5-generative-models/module-12-diffusion/ddpm-mnist.md)
+
+## Progress Tracker
+
+| Track | Modules | Notes | Practice |
+| --- | ---: | ---: | ---: |
+| Deep Learning Theory | 3 | 20 | 3 |
+| Computer Vision | 2 | 11 | 1 |
+| Sequences | 2 | 9 | 0 |
+| Transformers | 2 | 11 | 2 |
+| Generative Models | 3 | 16 | 3 |
+| **Total** | **12** | **67** | **9** |
+
+## Workflow
+
+1. Create or update a note from the checklist.
+2. Add math, diagrams, implementation details, and references directly inside the note.
+3. Add a practical assignment when the topic needs implementation.
+4. Mark completed items in this file.
+5. Commit changes locally after each meaningful learning step.
