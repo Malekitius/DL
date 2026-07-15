@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="title desc">
+  <title id="title">Backpropagation through time gradient flow</title>
+  <desc id="desc">An unrolled RNN receives losses at multiple time steps. Gradients flow backward through outputs and hidden-state connections.</desc>
+  <defs>
+    <marker id="forward-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#254E70"/>
+    </marker>
+    <marker id="backward-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#B42318"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="520" fill="#F7F9FB"/>
+  <text x="560" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#102A43">Backpropagation Through Time</text>
+  <text x="560" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#486581">Forward pass moves left to right; gradients move right to left through the unrolled graph.</text>
+
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(95,0)">
+      <rect x="35" y="210" width="145" height="95" rx="8" fill="#FFFFFF" stroke="#254E70" stroke-width="3"/>
+      <text x="107" y="267" text-anchor="middle" font-size="23" font-weight="700" fill="#102A43">RNN</text>
+      <rect x="60" y="380" width="95" height="55" rx="8" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2"/>
+      <text x="107" y="415" text-anchor="middle" font-size="20" font-weight="700" fill="#1B4332">x_1</text>
+      <rect x="60" y="95" width="95" height="55" rx="8" fill="#FFE8CC" stroke="#B86B00" stroke-width="2"/>
+      <text x="107" y="130" text-anchor="middle" font-size="20" font-weight="700" fill="#7A4400">L_1</text>
+      <path d="M107 380 V318" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+      <path d="M107 210 V162" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+      <path d="M132 162 V205" stroke="#B42318" stroke-width="3" fill="none" marker-end="url(#backward-arrow)"/>
+    </g>
+
+    <g transform="translate(365,0)">
+      <rect x="35" y="210" width="145" height="95" rx="8" fill="#FFFFFF" stroke="#254E70" stroke-width="3"/>
+      <text x="107" y="267" text-anchor="middle" font-size="23" font-weight="700" fill="#102A43">RNN</text>
+      <rect x="60" y="380" width="95" height="55" rx="8" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2"/>
+      <text x="107" y="415" text-anchor="middle" font-size="20" font-weight="700" fill="#1B4332">x_2</text>
+      <rect x="60" y="95" width="95" height="55" rx="8" fill="#FFE8CC" stroke="#B86B00" stroke-width="2"/>
+      <text x="107" y="130" text-anchor="middle" font-size="20" font-weight="700" fill="#7A4400">L_2</text>
+      <path d="M107 380 V318" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+      <path d="M107 210 V162" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+      <path d="M132 162 V205" stroke="#B42318" stroke-width="3" fill="none" marker-end="url(#backward-arrow)"/>
+    </g>
+
+    <g transform="translate(635,0)">
+      <rect x="35" y="210" width="145" height="95" rx="8" fill="#FFFFFF" stroke="#254E70" stroke-width="3"/>
+      <text x="107" y="267" text-anchor="middle" font-size="23" font-weight="700" fill="#102A43">RNN</text>
+      <rect x="60" y="380" width="95" height="55" rx="8" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2"/>
+      <text x="107" y="415" text-anchor="middle" font-size="20" font-weight="700" fill="#1B4332">x_3</text>
+      <rect x="60" y="95" width="95" height="55" rx="8" fill="#FFE8CC" stroke="#B86B00" stroke-width="2"/>
+      <text x="107" y="130" text-anchor="middle" font-size="20" font-weight="700" fill="#7A4400">L_3</text>
+      <path d="M107 380 V318" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+      <path d="M107 210 V162" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+      <path d="M132 162 V205" stroke="#B42318" stroke-width="3" fill="none" marker-end="url(#backward-arrow)"/>
+    </g>
+
+    <g transform="translate(905,0)">
+      <rect x="35" y="210" width="145" height="95" rx="8" fill="#FFFFFF" stroke="#254E70" stroke-width="3"/>
+      <text x="107" y="267" text-anchor="middle" font-size="23" font-weight="700" fill="#102A43">RNN</text>
+      <rect x="60" y="380" width="95" height="55" rx="8" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2"/>
+      <text x="107" y="415" text-anchor="middle" font-size="20" font-weight="700" fill="#1B4332">x_4</text>
+      <rect x="60" y="95" width="95" height="55" rx="8" fill="#FFE8CC" stroke="#B86B00" stroke-width="2"/>
+      <text x="107" y="130" text-anchor="middle" font-size="20" font-weight="700" fill="#7A4400">L_4</text>
+      <path d="M107 380 V318" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+      <path d="M107 210 V162" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+      <path d="M132 162 V205" stroke="#B42318" stroke-width="3" fill="none" marker-end="url(#backward-arrow)"/>
+    </g>
+  </g>
+
+  <path d="M275 258 H388" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+  <path d="M545 258 H658" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+  <path d="M815 258 H928" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#forward-arrow)"/>
+
+  <path d="M390 288 H277" stroke="#B42318" stroke-width="3" fill="none" marker-end="url(#backward-arrow)"/>
+  <path d="M660 288 H547" stroke="#B42318" stroke-width="3" fill="none" marker-end="url(#backward-arrow)"/>
+  <path d="M930 288 H817" stroke="#B42318" stroke-width="3" fill="none" marker-end="url(#backward-arrow)"/>
+
+  <text x="331" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#254E70">h_1</text>
+  <text x="601" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#254E70">h_2</text>
+  <text x="871" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#254E70">h_3</text>
+
+  <text x="331" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#B42318">gradients</text>
+  <text x="601" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#B42318">gradients</text>
+  <text x="871" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#B42318">gradients</text>
+
+  <rect x="380" y="465" width="360" height="34" rx="6" fill="#FFF1F0" stroke="#B42318" stroke-width="2"/>
+  <text x="560" y="488" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#7A271A">shared weights receive summed gradients</text>
+</svg>

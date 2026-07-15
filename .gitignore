@@ -9,6 +9,7 @@ __pycache__/
 .ruff_cache/
 .coverage
 htmlcov/
+instruction.md
 
 # Virtual environments
 .venv/

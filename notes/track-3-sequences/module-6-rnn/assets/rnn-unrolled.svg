@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-labelledby="title desc">
+  <title id="title">RNN unrolled through time</title>
+  <desc id="desc">The same recurrent neural network cell is reused at each time step, with hidden states passing information from left to right.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#254E70"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="470" fill="#F7F9FB"/>
+  <text x="550" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#486581">The same parameters are reused at every time step</text>
+  <line x1="115" y1="245" x2="990" y2="245" stroke="#BCCCDC" stroke-width="2" stroke-dasharray="7 8"/>
+  <text x="550" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#102A43">time</text>
+
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(100,0)">
+      <rect x="35" y="185" width="150" height="105" rx="8" fill="#FFFFFF" stroke="#254E70" stroke-width="3"/>
+      <text x="110" y="247" text-anchor="middle" font-size="25" font-weight="700" fill="#102A43">RNN</text>
+      <rect x="55" y="60" width="110" height="60" rx="8" fill="#FFE8CC" stroke="#B86B00" stroke-width="2"/>
+      <text x="110" y="99" text-anchor="middle" font-size="22" font-weight="700" fill="#7A4400">o_1</text>
+      <rect x="55" y="345" width="110" height="60" rx="8" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2"/>
+      <text x="110" y="384" text-anchor="middle" font-size="22" font-weight="700" fill="#1B4332">x_1</text>
+      <path d="M110 345 V302" stroke="#254E70" stroke-width="3" marker-end="url(#arrow)"/>
+      <path d="M110 185 V132" stroke="#254E70" stroke-width="3" marker-end="url(#arrow)"/>
+    </g>
+
+    <g transform="translate(375,0)">
+      <rect x="35" y="185" width="150" height="105" rx="8" fill="#FFFFFF" stroke="#254E70" stroke-width="3"/>
+      <text x="110" y="247" text-anchor="middle" font-size="25" font-weight="700" fill="#102A43">RNN</text>
+      <rect x="55" y="60" width="110" height="60" rx="8" fill="#FFE8CC" stroke="#B86B00" stroke-width="2"/>
+      <text x="110" y="99" text-anchor="middle" font-size="22" font-weight="700" fill="#7A4400">o_2</text>
+      <rect x="55" y="345" width="110" height="60" rx="8" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2"/>
+      <text x="110" y="384" text-anchor="middle" font-size="22" font-weight="700" fill="#1B4332">x_2</text>
+      <path d="M110 345 V302" stroke="#254E70" stroke-width="3" marker-end="url(#arrow)"/>
+      <path d="M110 185 V132" stroke="#254E70" stroke-width="3" marker-end="url(#arrow)"/>
+    </g>
+
+    <g transform="translate(650,0)">
+      <rect x="35" y="185" width="150" height="105" rx="8" fill="#FFFFFF" stroke="#254E70" stroke-width="3"/>
+      <text x="110" y="247" text-anchor="middle" font-size="25" font-weight="700" fill="#102A43">RNN</text>
+      <rect x="55" y="60" width="110" height="60" rx="8" fill="#FFE8CC" stroke="#B86B00" stroke-width="2"/>
+      <text x="110" y="99" text-anchor="middle" font-size="22" font-weight="700" fill="#7A4400">o_3</text>
+      <rect x="55" y="345" width="110" height="60" rx="8" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2"/>
+      <text x="110" y="384" text-anchor="middle" font-size="22" font-weight="700" fill="#1B4332">x_3</text>
+      <path d="M110 345 V302" stroke="#254E70" stroke-width="3" marker-end="url(#arrow)"/>
+      <path d="M110 185 V132" stroke="#254E70" stroke-width="3" marker-end="url(#arrow)"/>
+    </g>
+  </g>
+
+  <path d="M70 238 H122" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M285 238 H397" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M560 238 H672" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M835 238 H990" stroke="#254E70" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+
+  <text x="90" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#3D2A73">h_0</text>
+  <text x="340" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#3D2A73">h_1</text>
+  <text x="615" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#3D2A73">h_2</text>
+  <text x="930" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#3D2A73">h_3</text>
+</svg>

@@ -151,8 +151,8 @@ The notes are written in English. The purpose of this repository is to build a p
 
 **Notes**
 
-- [ ] [Vanilla RNN](notes/track-3-sequences/module-6-rnn/vanilla-rnn.md)
-- [ ] [Backpropagation Through Time](notes/track-3-sequences/module-6-rnn/bptt.md)
+- [x] [Vanilla RNN](notes/track-3-sequences/module-6-rnn/vanilla-rnn.md)
+- [x] [Backpropagation Through Time](notes/track-3-sequences/module-6-rnn/bptt.md)
 - [ ] [Vanishing Gradients](notes/track-3-sequences/module-6-rnn/vanishing-gradients.md)
 - [ ] [Exploding Gradients](notes/track-3-sequences/module-6-rnn/exploding-gradients.md)
 
@@ -182,11 +182,11 @@ The notes are written in English. The purpose of this repository is to build a p
 
 **Notes**
 
-- [ ] [Seq2Seq](notes/track-4-transformers/module-8-attention/seq2seq.md)
-- [ ] [Bahdanau Attention](notes/track-4-transformers/module-8-attention/bahdanau-attention.md)
-- [ ] [Self-Attention](notes/track-4-transformers/module-8-attention/self-attention.md)
-- [ ] [Scaled Dot-Product Attention](notes/track-4-transformers/module-8-attention/scaled-dot-product-attention.md)
-- [ ] [Multi-Head Attention](notes/track-4-transformers/module-8-attention/multi-head-attention.md)
+- [x] [Seq2Seq](notes/track-4-transformers/module-8-attention/seq2seq.md)
+- [x] [Bahdanau Attention](notes/track-4-transformers/module-8-attention/bahdanau-attention.md)
+- [x] [Self-Attention](notes/track-4-transformers/module-8-attention/self-attention.md)
+- [x] [Scaled Dot-Product Attention](notes/track-4-transformers/module-8-attention/scaled-dot-product-attention.md)
+- [x] [Multi-Head Attention](notes/track-4-transformers/module-8-attention/multi-head-attention.md)
 
 ### Module 9: Transformer
 
@@ -196,12 +196,13 @@ The notes are written in English. The purpose of this repository is to build a p
 
 **Notes**
 
-- [ ] [Encoder](notes/track-4-transformers/module-9-transformer/encoder.md)
-- [ ] [Decoder](notes/track-4-transformers/module-9-transformer/decoder.md)
-- [ ] [Positional Encoding](notes/track-4-transformers/module-9-transformer/positional-encoding.md)
+- [x] [Encoder](notes/track-4-transformers/module-9-transformer/encoder.md)
+- [x] [Decoder](notes/track-4-transformers/module-9-transformer/decoder.md)
+- [x] [Positional Encoding](notes/track-4-transformers/module-9-transformer/positional-encoding.md)
 - [ ] [Residual Connections](notes/track-4-transformers/module-9-transformer/residual-connections.md)
 - [ ] [LayerNorm](notes/track-4-transformers/module-9-transformer/layernorm.md)
 - [ ] [Full Transformer Architecture](notes/track-4-transformers/module-9-transformer/full-transformer-architecture.md)
+- [ ] [Modern Transformer Architectures](notes/track-4-transformers/module-9-transformer/modern-transformer-architectures.md)
 
 **Practice**
 
