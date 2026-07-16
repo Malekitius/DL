@@ -199,7 +199,7 @@ The notes are written in English. The purpose of this repository is to build a p
 - [x] [Encoder](notes/track-4-transformers/module-9-transformer/encoder.md)
 - [x] [Decoder](notes/track-4-transformers/module-9-transformer/decoder.md)
 - [x] [Positional Encoding](notes/track-4-transformers/module-9-transformer/positional-encoding.md)
-- [ ] [Residual Connections](notes/track-4-transformers/module-9-transformer/residual-connections.md)
+- [x] [Residual Connections](notes/track-4-transformers/module-9-transformer/residual-connections.md)
 - [ ] [LayerNorm](notes/track-4-transformers/module-9-transformer/layernorm.md)
 - [ ] [Full Transformer Architecture](notes/track-4-transformers/module-9-transformer/full-transformer-architecture.md)
 - [ ] [Modern Transformer Architectures](notes/track-4-transformers/module-9-transformer/modern-transformer-architectures.md)
